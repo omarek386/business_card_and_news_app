@@ -1,5 +1,5 @@
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:21384A,55:396685,100:79ADAD&height=210&section=header&text=Business%20Card%20%26%20News%20App&fontSize=38&fontColor=FFFFFF&fontAlignY=38&desc=Flutter%20UI%20App%20%E2%80%A2%20Digital%20Business%20Card%20%26%20News%20Article%20Showcase&descSize=16&descAlignY=58&animation=fadeIn" alt="Business Card & News App Banner" width="100%" />
+  <img src="assets/banner.svg" alt="Business Card & News App Banner" width="100%" />
 
   <p>
     <img src="https://img.shields.io/badge/Flutter-Cross--Platform-396685?style=for-the-badge&logo=flutter&logoColor=79ADAD&labelColor=21384A" alt="Flutter" />
@@ -156,5 +156,5 @@ business_card_and_news_app/
 </div>
 
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:79ADAD,45:396685,100:21384A&height=120&section=footer" alt="Footer Banner" width="100%" />
+  <img src="assets/footer.svg" alt="Footer Banner" width="100%" />
 </div>
